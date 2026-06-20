@@ -1,4 +1,4 @@
 # student-demo
 this is my first Git repository
 <br>
-Author Muhammad Ahmer
+Author Muhammad Ahmer (student)
